@@ -1,0 +1,15 @@
+create table if not exists prop_flow_add(
+add_id bigint not null,
+flow_id bigint null,
+added_by varchar(255) null,
+added_string varchar(255) null,
+flow_name varchar(255) null,
+description varchar(255) null,
+version varchar(255) null,
+status varchar(255) null,
+component_count bigint null,
+approval_status varchar(255) null,
+approved_by varchar(255) null,
+approved_string varchar(255) null,
+remarks varchar(255) null,
+constraint prop_flow_add_pk primary key(add_id));
